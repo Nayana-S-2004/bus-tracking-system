@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bus Tracking System</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="nav-title">Bus Tracker</h1>
+            <div class="nav-links">
+                <a href="index.html">Map</a>
+                <a href="my-stop.html">My Stop</a>
+                <a href="admin.html">Admin</a>
+                <a href="login.html">Login</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="container">
+            <h2>Live Bus Tracking</h2>
+            
+            <div class="trip-selector">
+                <label for="tripSelect">Select Trip:</label>
+                <select id="tripSelect">
+                    <option value="">Loading trips...</option>
+                </select>
+            </div>
+
+            <div class="content-grid">
+                <div class="map-section">
+                    <div id="map"></div>
+                </div>
+                
+                <div class="info-panel">
+                    <h3>Trip Details</h3>
+                    <div id="tripInfo">
+                        <p>Select a trip to view details</p>
+                    </div>
+                    
+                    <div class="stops-list">
+                        <h4>Stops</h4>
+                        <div id="stopsList"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/map.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

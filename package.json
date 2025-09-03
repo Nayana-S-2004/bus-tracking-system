@@ -1,0 +1,17 @@
+{
+  "name": "bus-tracking-system",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "node app.js",
+    "start": "node app.js",
+    "seed": "node scripts/simple-seed.js",
+    "simulate": "node scripts/simulate.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.38.0",
+    "bcryptjs": "^2.4.3",
+    "express": "^4.18.0",
+    "jsonwebtoken": "^9.0.2",
+    "dotenv": "^16.0.0"
+  }
+}
